@@ -4,7 +4,7 @@
 
 ## 这是什么
 
-这是一个面向 GEO（Generative Engine Optimization，生成式引擎优化）、AEO（Answer Engine Optimization，答案引擎优化）与 AI 搜索研究的**论文合集**：共收录 **149 篇**论文索引，其中 **99 篇**附有 PDF 原文，按 **11 个主题**分门别类存放；另外 50 篇因许可原因，仅收录元数据与原文链接。
+这是一个面向 GEO（Generative Engine Optimization，生成式引擎优化）、AEO（Answer Engine Optimization，答案引擎优化）与 AI 搜索研究的**论文合集**：共收录 **150 篇**论文索引，其中 **99 篇**附有 PDF 原文，按 **11 个主题**分门别类存放；另外 51 篇因许可原因，仅收录元数据与原文链接。
 
 无论你是刚开始关注 GEO 的产品经理、独立开发者、SEO / GEO 从业者，还是做 AI 搜索方向的研究者，都可以在这里按主题找到对应的代表性工作。
 
@@ -54,7 +54,7 @@
 | --- | --- | ---: | ---: |
 | [01_GEO基础框架](./01_GEO基础框架/) | GEO 基础框架 | 6 | 6 |
 | [02_GEO方法优化](./02_GEO方法优化/) | GEO 方法优化 | 16 | 14 |
-| [03_GEO测量评估](./03_GEO测量评估/) | GEO 测量评估 | 24 | 17 |
+| [03_GEO测量评估](./03_GEO测量评估/) | GEO 测量评估 | 25 | 17 |
 | [04_AI搜索实证](./04_AI搜索实证/) | AI 搜索实证 | 20 | 14 |
 | [05_AEO理论整合](./05_AEO理论整合/) | AEO 理论整合 | 6 | 6 |
 | [06_风险操纵](./06_风险操纵/) | 风险、操纵与对抗 | 25 | 21 |
@@ -63,7 +63,7 @@
 | [09_RAG检索优化](./09_RAG检索优化/) | RAG 检索优化 | 4 | 3 |
 | [10_搜索评估治理](./10_搜索评估治理/) | 搜索评估与治理 | 7 | 7 |
 | [11_SEO基础与搜索原理](./11_SEO基础与搜索原理/) | SEO 基础与搜索原理 | 25 | 0 |
-| 合计 | | 149 | 99 |
+| 合计 | | 150 | 99 |
 
 ## 资料说明
 
@@ -78,6 +78,7 @@
 - 2026-11-02 新增收录 12 篇：2 篇为 2026-10-29 首次提交的新论文，10 篇为遗漏补录；其中 8 篇按 Creative Commons 类许可收录 PDF，4 篇为 arXiv 非独占分发许可、仅收录元数据与原站链接。本轮的更新记录与收录来源见 `00_资料说明/2026-11-02_更新记录.md` 与 `00_资料说明/2026-11-02_收录与来源.json`。
 - 2026-11-09 新增收录 6 篇：均为 2026-10-31 至 2026-11-05 首次提交的新论文，无补录；其中 3 篇按 Creative Commons 类许可收录 PDF，3 篇为 arXiv 非独占分发许可、仅收录元数据与原站链接。本轮的更新记录与收录来源见 `00_资料说明/2026-11-09_更新记录.md` 与 `00_资料说明/2026-11-09_收录与来源.json`。
 - 2026-11-11 新增收录 25 篇：均为 SEO／搜索科学奠基经典的专题补录，开设新主题 `11_SEO基础与搜索原理`；25 篇因出版社版权、机构技术报告或 arXiv 非独占分发许可，全部仅收录元数据与原站链接（PDF 0 篇）。本轮的更新记录与收录来源见 `00_资料说明/2026-11-11_更新记录.md` 与 `00_资料说明/2026-11-11_收录与来源.json`。
+- 2026-11-16 新增收录 1 篇：为 2026-11-07 首次提交的新论文，因 arXiv 非独占分发许可，仅收录元数据与原站链接（PDF 0 篇）。本轮的更新记录与收录来源见 `00_资料说明/2026-11-16_更新记录.md` 与 `00_资料说明/2026-11-16_收录与来源.json`。
 - [本轮更新记录](./00_资料说明/2026-10-25_GEO论文更新记录.md)记录范围、阅读建议和证据边界；[收录与来源](./00_资料说明/2026-10-25_收录与来源.json)记录作者、版本、原始许可、路径和 SHA-256。
 - 本轮 11 份公开 PDF 保留各自的 Creative Commons 许可；5 篇采用 arXiv 非独占分发许可的论文仅发布元数据与原站链接。本地阅读副本放在 `本地阅读_2026-10-25/`，不提交至 GitHub。论文原件保持原样，权利归原作者或出版方。
 
@@ -142,6 +143,7 @@
 | [原站 PDF](https://arxiv.org/pdf/2611.01126) | Do GEO Gains Survive the Live Web? Evaluating In-the-Wild Visibility Gains of Generative Engine Optimization via LIVE-GEO | 2026 | arXiv，2026-11-09 收录 |
 | [原站 PDF](https://arxiv.org/pdf/2611.00884) | When 200 OK Is Not an Answer: Silent Fetch Failures in Agentic Web Content Acquisition | 2026 | arXiv，2026-11-09 收录 |
 | [原站 PDF](https://arxiv.org/pdf/2611.01582) | Measuring User Success in Randomized Search Experiments: Interpreting Good Abandonment in Generative AI Search | 2026 | arXiv，2026-11-09 收录 |
+| [原站 PDF](https://arxiv.org/pdf/2611.10715) | From User Behaviors to Satisfaction Judgments: Reasoning about User Satisfaction with AI Overviews | 2026 | arXiv，2026-11-16 收录 |
 
 ### 04_AI搜索实证 AI 搜索实证
 
