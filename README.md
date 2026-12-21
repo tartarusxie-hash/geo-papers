@@ -4,7 +4,7 @@
 
 ## 这是什么
 
-这是一个面向 GEO（Generative Engine Optimization，生成式引擎优化）、AEO（Answer Engine Optimization，答案引擎优化）与 AI 搜索研究的**论文合集**：共收录 **168 篇**论文索引，其中 **109 篇**附有 PDF 原文，按 **11 个主题**分门别类存放；另外 59 篇因许可原因，仅收录元数据与原文链接。
+这是一个面向 GEO（Generative Engine Optimization，生成式引擎优化）、AEO（Answer Engine Optimization，答案引擎优化）与 AI 搜索研究的**论文合集**：共收录 **180 篇**论文索引，其中 **120 篇**附有 PDF 原文，按 **11 个主题**分门别类存放；另外 60 篇因许可原因，仅收录元数据与原文链接。
 
 无论你是刚开始关注 GEO 的产品经理、独立开发者、SEO / GEO 从业者，还是做 AI 搜索方向的研究者，都可以在这里按主题找到对应的代表性工作。
 
@@ -35,7 +35,7 @@
 
 - **来源可核**：每篇论文都记录了来源与原始链接，题名、年份、页数、来源集中在 `00_资料说明/论文清单.csv`，一篇一查。
 - **原件不改**：PDF 保持原样，可用 `00_资料说明/checksums.sha256` 校验完整性。
-- **尊重许可**：与来源仓库的处理一致——因许可原因仅收录元数据与原文链接的论文共 59 篇（arXiv 非独占分发许可论文，以及出版社版权的 SEO／搜索科学经典与期刊论文），其余 109 篇收录 PDF 原文。
+- **尊重许可**：与来源仓库的处理一致——因许可原因仅收录元数据与原文链接的论文共 60 篇（arXiv 非独占分发许可论文，以及出版社版权的 SEO／搜索科学经典与期刊论文），其余 120 篇收录 PDF 原文。
 - **持续更新**：本合集会持续跟踪新发表的 GEO / AEO / AI 搜索论文，按同一套分类增补进来。
 
 ## 来源与许可
@@ -44,7 +44,7 @@
 
 ---
 
-本目录收纳 GEO、AEO、AI Search、生成式搜索引擎优化与引用操纵相关论文资料。源资料来自 `GEO_AI搜索_AEO_论文合集`、2026-06-20 近 30 天新增论文调研，2026-07-21 新增的中文生成式搜索实证论文，以及 2026-10-25、2026-10-30、2026-11-02 三次文献更新。当前包含 168 篇论文索引，其中 109 份 PDF 按主题保存在 11 个目录，59 篇通过原始来源阅读。
+本目录收纳 GEO、AEO、AI Search、生成式搜索引擎优化与引用操纵相关论文资料。源资料来自 `GEO_AI搜索_AEO_论文合集`、2026-06-20 近 30 天新增论文调研，2026-07-21 新增的中文生成式搜索实证论文，以及 2026-10-25、2026-10-30、2026-11-02 三次文献更新。当前包含 180 篇论文索引，其中 120 份 PDF 按主题保存在 11 个目录，60 篇通过原始来源阅读。
 
 原仓库在线导航页：[https://yaojingang.github.io/geo-citation-lab/02-geo-aeo-ai-search-papers/](https://yaojingang.github.io/geo-citation-lab/02-geo-aeo-ai-search-papers/)
 
@@ -54,16 +54,16 @@
 | --- | --- | ---: | ---: |
 | [01_GEO基础框架](./01_GEO基础框架/) | GEO 基础框架 | 6 | 6 |
 | [02_GEO方法优化](./02_GEO方法优化/) | GEO 方法优化 | 16 | 14 |
-| [03_GEO测量评估](./03_GEO测量评估/) | GEO 测量评估 | 28 | 18 |
-| [04_AI搜索实证](./04_AI搜索实证/) | AI 搜索实证 | 25 | 18 |
-| [05_AEO理论整合](./05_AEO理论整合/) | AEO 理论整合 | 7 | 6 |
+| [03_GEO测量评估](./03_GEO测量评估/) | GEO 测量评估 | 31 | 21 |
+| [04_AI搜索实证](./04_AI搜索实证/) | AI 搜索实证 | 26 | 19 |
+| [05_AEO理论整合](./05_AEO理论整合/) | AEO 理论整合 | 9 | 8 |
 | [06_风险操纵](./06_风险操纵/) | 风险、操纵与对抗 | 27 | 22 |
-| [07_垂直多模态](./07_垂直多模态/) | 垂直场景与多模态 | 11 | 8 |
-| [08_AI搜索架构与AgenticSearch](./08_AI搜索架构与AgenticSearch/) | AI 搜索架构与 Agentic Search | 11 | 7 |
+| [07_垂直多模态](./07_垂直多模态/) | 垂直场景与多模态 | 14 | 10 |
+| [08_AI搜索架构与AgenticSearch](./08_AI搜索架构与AgenticSearch/) | AI 搜索架构与 Agentic Search | 12 | 8 |
 | [09_RAG检索优化](./09_RAG检索优化/) | RAG 检索优化 | 4 | 3 |
-| [10_搜索评估治理](./10_搜索评估治理/) | 搜索评估与治理 | 8 | 7 |
+| [10_搜索评估治理](./10_搜索评估治理/) | 搜索评估与治理 | 10 | 9 |
 | [11_SEO基础与搜索原理](./11_SEO基础与搜索原理/) | SEO 基础与搜索原理 | 25 | 0 |
-| 合计 | | 168 | 109 |
+| 合计 | | 180 | 120 |
 
 ## 资料说明
 
@@ -83,6 +83,7 @@
 - 2026-11-30 新增收录 4 篇：3 篇为 2026-11-23 至 2026-11-25 首次提交的新论文，1 篇为期刊论文补录；其中 1 篇按 Creative Commons 类许可收录 PDF，2 篇为 arXiv 非独占分发许可、仅收录元数据与原站链接，1 篇期刊论文仅收录元数据与 DOI 链接（其 CC 预印本 PDF 待下载后补）。本轮的更新记录与收录来源见 `00_资料说明/2026-11-30_更新记录.md` 与 `00_资料说明/2026-11-30_收录与来源.json`。
 - 2026-12-07 新增收录 6 篇：均为 2026-11-26 至 2026-12-03 首次提交的新论文，无补录；其中 5 篇按 Creative Commons 类许可收录 PDF，1 篇为 arXiv 非独占分发许可、仅收录元数据与原站链接。本轮的更新记录与收录来源见 `00_资料说明/2026-12-07_更新记录.md` 与 `00_资料说明/2026-12-07_收录与来源.json`。
 - 2026-12-14 新增收录 4 篇：2 篇为 2026-12-04 至 2026-12-08 首次提交/发表的新论文，2 篇为期刊论文补录；其中 3 篇按 Creative Commons 类许可收录 PDF，1 篇期刊论文为出版社版权、仅收录元数据与 DOI 链接；另有 2 篇许可未核实暂缓。本轮的更新记录与收录来源见 `00_资料说明/2026-12-14_更新记录.md` 与 `00_资料说明/2026-12-14_收录与来源.json`。
+- 2026-12-21 新增收录 12 篇：9 篇为 2026-12-11 至 2026-12-17 首次提交/发表的新论文，3 篇为补录（含上轮扩词复查 1 篇与两篇期刊综述）；其中 11 篇按 Creative Commons 类许可收录 PDF，1 篇为 arXiv 非独占分发许可、仅收录元数据与原站链接；另有 4 篇许可未核实暂缓。本轮的更新记录与收录来源见 `00_资料说明/2026-12-21_更新记录.md` 与 `00_资料说明/2026-12-21_收录与来源.json`。
 - [本轮更新记录](./00_资料说明/2026-10-25_GEO论文更新记录.md)记录范围、阅读建议和证据边界；[收录与来源](./00_资料说明/2026-10-25_收录与来源.json)记录作者、版本、原始许可、路径和 SHA-256。
 - 本轮 11 份公开 PDF 保留各自的 Creative Commons 许可；5 篇采用 arXiv 非独占分发许可的论文仅发布元数据与原站链接。本地阅读副本放在 `本地阅读_2026-10-25/`，不提交至 GitHub。论文原件保持原样，权利归原作者或出版方。
 
@@ -151,6 +152,9 @@
 | [原站 PDF](https://arxiv.org/pdf/2611.19655) | User First Intelligence: Three Measurements of Search and AI-Answer Analytics (SEO and GEO/AEO), and a Knowledge-Graph Framework for Query Discovery Beyond Search Volume | 2026 | arXiv，2026-11-23 收录 |
 | [原站 PDF](https://arxiv.org/pdf/2611.30819) | Ask Again: Answer-List Instability in Generative Engines | 2026 | arXiv，2026-11-30 收录 |
 | [03_GEO测量评估_Measuring_AI_Search_Visibility_for_AEO_and_GEO_What_Citation_Metrics_from_ChatGPT_Google_AI_Overviews_and_Perplexity_Measure.pdf](./03_GEO测量评估/03_GEO测量评估_Measuring_AI_Search_Visibility_for_AEO_and_GEO_What_Citation_Metrics_from_ChatGPT_Google_AI_Overviews_and_Perplexity_Measure.pdf) | Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure | 2026 | arXiv，2026-12-07 收录 |
+| [03_GEO测量评估_What_Does_an_AI_Visibility_Score_Measure_Separating_the_Brand_from_the_Noise_in_GEO.pdf](./03_GEO测量评估/03_GEO测量评估_What_Does_an_AI_Visibility_Score_Measure_Separating_the_Brand_from_the_Noise_in_GEO.pdf) | What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO | 2026 | arXiv，2026-12-21 收录 |
+| [03_GEO测量评估_Query_Trees_A_Measurement_Theory_for_Auditing_Brands_in_Generative_Answers.pdf](./03_GEO测量评估/03_GEO测量评估_Query_Trees_A_Measurement_Theory_for_Auditing_Brands_in_Generative_Answers.pdf) | Query Trees: A Measurement Theory for Auditing Brands in Generative Answers | 2026 | arXiv，2026-12-21 收录 |
+| [03_GEO测量评估_What_does_utm_source_chatgpt_com_on_a_visit_prove_Measurements_on_one_site_December_2026.pdf](./03_GEO测量评估/03_GEO测量评估_What_does_utm_source_chatgpt_com_on_a_visit_prove_Measurements_on_one_site_December_2026.pdf) | What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026 | 2026 | arXiv，2026-12-21 收录 |
 
 ### 04_AI搜索实证 AI 搜索实证
 
@@ -181,6 +185,7 @@
 | [04_AI搜索实证_Refetch_times_of_AI_crawlers_a_paired_comparison_with_Googlebot.pdf](./04_AI搜索实证/04_AI搜索实证_Refetch_times_of_AI_crawlers_a_paired_comparison_with_Googlebot.pdf) | Refetch times of AI crawlers: a paired comparison with Googlebot | 2026 | arXiv，2026-12-07 收录 |
 | [04_AI搜索实证_How_soon_AI_crawlers_fetch_new_pages_a_paired_comparison_with_Googlebot.pdf](./04_AI搜索实证/04_AI搜索实证_How_soon_AI_crawlers_fetch_new_pages_a_paired_comparison_with_Googlebot.pdf) | How soon AI crawlers fetch new pages: a paired comparison with Googlebot | 2026 | arXiv，2026-12-07 收录 |
 | [04_AI搜索实证_Generative_AI_search_boosts_perceived_result_quality_regardless_of_the_underlying_information_availability.pdf](./04_AI搜索实证/04_AI搜索实证_Generative_AI_search_boosts_perceived_result_quality_regardless_of_the_underlying_information_availability.pdf) | Generative AI search boosts perceived result quality regardless of the underlying information availability | 2026 | arXiv，2026-12-14 收录 |
+| [04_AI搜索实证_Childrens_Evaluation_of_Human_Search_Engine_and_Generative_AI_Information_Sources_Across_Temporal_Domains.pdf](./04_AI搜索实证/04_AI搜索实证_Childrens_Evaluation_of_Human_Search_Engine_and_Generative_AI_Information_Sources_Across_Temporal_Domains.pdf) | Children’s Evaluation of Human, Search Engine, and Generative AI Information Sources Across Temporal Domains | 2026 | Journal of Multidisciplinary Knowledge，2026-12-21 收录 |
 ### 05_AEO理论整合 AEO 理论整合
 
 | 文件 | 论文题名 | 年份 | 来源 |
@@ -192,6 +197,8 @@
 | [05_AEO理论整合_Zero_Click_Search_and_Answer_Engines_Literature_Review.pdf](./05_AEO理论整合/05_AEO理论整合_Zero_Click_Search_and_Answer_Engines_Literature_Review.pdf) | Zero-Click Search and Answer Engines: A Literature Review on SEO Transformation in Digital Marketing | 2025/2026 | JIEM |
 | [05_AEO理论整合_AX_is_the_New_AEO.pdf](./05_AEO理论整合/05_AEO理论整合_AX_is_the_New_AEO.pdf) | AX is the New AEO | 2026 | arXiv，2026-10-30 收录 |
 | [原站链接](https://doi.org/10.69554/ihad7703) | Adapting search engine optimisation and content strategies for artificial intelligence-powered discovery: A practical framework for generative engine optimisation and content readiness | 2026 | Journal of Digital & Social Media Marketing，2026-12-14 收录 |
+| [05_AEO理论整合_The_Evolution_of_SEO_in_the_Era_of_Generative_AI_A_Business_Intelligence_Perspective.pdf](./05_AEO理论整合/05_AEO理论整合_The_Evolution_of_SEO_in_the_Era_of_Generative_AI_A_Business_Intelligence_Perspective.pdf) | The Evolution of SEO in the Era of Generative AI: A Business Intelligence Perspective | 2026 | Electronics，2026-12-21 收录 |
+| [05_AEO理论整合_Positioning_SEO_in_the_Research_Field_of_AI_in_Web_Search_A_Bibliometric_Analysis_and_Agenda_for_Future_Research.pdf](./05_AEO理论整合/05_AEO理论整合_Positioning_SEO_in_the_Research_Field_of_AI_in_Web_Search_A_Bibliometric_Analysis_and_Agenda_for_Future_Research.pdf) | Positioning SEO in the Research Field of AI in Web Search: A Bibliometric Analysis and Agenda for Future Research | 2026 | Future Internet，2026-12-21 收录 |
 
 ### 06_风险操纵 风险、操纵与对抗
 
@@ -239,6 +246,9 @@
 | [07_垂直多模态_Does_the_Citation_Matter_Quality_Grounding_and_Physician_Rubric_Accuracy_of_Googles_AI_Overviews_for_Medical_Information.pdf](./07_垂直多模态/07_垂直多模态_Does_the_Citation_Matter_Quality_Grounding_and_Physician_Rubric_Accuracy_of_Googles_AI_Overviews_for_Medical_Information.pdf) | Does the Citation Matter? Quality, Grounding, and Physician-Rubric Accuracy of Google's AI Overviews for Medical Information | 2026 | arXiv，2026-11-02 收录 |
 | [07_垂直多模态_Auditing_Generative_Engine_Optimization_in_Crypto_Asset_Markets.pdf](./07_垂直多模态/07_垂直多模态_Auditing_Generative_Engine_Optimization_in_Crypto_Asset_Markets.pdf) | Auditing Generative Engine Optimization in Crypto-Asset Markets | 2026 | Data (MDPI)，2026-12-14 收录 |
 | [07_垂直多模态_Optimizing_Educational_Content_for_AI_Citation_A_Multi_Design_Field_Study_of_Hosted_Course_Pages_Across_Four_Generative_AI_Platforms.pdf](./07_垂直多模态/07_垂直多模态_Optimizing_Educational_Content_for_AI_Citation_A_Multi_Design_Field_Study_of_Hosted_Course_Pages_Across_Four_Generative_AI_Platforms.pdf) | Optimizing Educational Content for AI Citation: A Multi-Design Field Study of Hosted Course Pages Across Four Generative AI Platforms | 2026 | Big Data and Cognitive Computing (MDPI)，2026-12-14 收录 |
+| [07_垂直多模态_Evaluating_Generative_Engine_Optimization_for_Educational_Resource_Selection_Controlled_Experiments_with_Large_Language_Models.pdf](./07_垂直多模态/07_垂直多模态_Evaluating_Generative_Engine_Optimization_for_Educational_Resource_Selection_Controlled_Experiments_with_Large_Language_Models.pdf) | Evaluating Generative Engine Optimization for Educational Resource Selection: Controlled Experiments with Large Language Models | 2026 | Information，2026-12-21 收录 |
+| [07_垂直多模态_Auditing_Brand_and_Product_Visibility_in_AI_Shopping_Recommendations_A_Methodological_Framework_with_an_Illustrative_Application.pdf](./07_垂直多模态/07_垂直多模态_Auditing_Brand_and_Product_Visibility_in_AI_Shopping_Recommendations_A_Methodological_Framework_with_an_Illustrative_Application.pdf) | Auditing Brand and Product Visibility in AI Shopping Recommendations: A Methodological Framework with an Illustrative Application | 2026 | Journal of Theoretical and Applied Electronic Commerce Research，2026-12-21 收录 |
+| [原站 PDF](https://arxiv.org/pdf/2612.09228) | Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia | 2026 | arXiv，2026-12-21 收录 |
 ### 08_AI搜索架构与AgenticSearch AI 搜索架构与 Agentic Search
 
 | 文件 | 论文题名 | 年份 | 来源 |
@@ -254,6 +264,7 @@
 | [08_AI搜索架构与AgenticSearch_IntentGR_Enhancing_Intent_for_End_to_End_Personalized_Generative_Retrieval_in_Search.pdf](./08_AI搜索架构与AgenticSearch/08_AI搜索架构与AgenticSearch_IntentGR_Enhancing_Intent_for_End_to_End_Personalized_Generative_Retrieval_in_Search.pdf) | IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search | 2026 | arXiv，2026-11-23 收录 |
 | [08_AI搜索架构与AgenticSearch_Fetch_Read_Reuse_How_AI_Search_Agents_Bend_the_Webs_Rules.pdf](./08_AI搜索架构与AgenticSearch/08_AI搜索架构与AgenticSearch_Fetch_Read_Reuse_How_AI_Search_Agents_Bend_the_Webs_Rules.pdf) | Fetch, Read, Reuse: How AI Search Agents Bend the Web's Rules | 2026 | arXiv，2026-11-30 收录 |
 | [原站 PDF](https://arxiv.org/pdf/2611.33627) | Welfare-Enhancing Mechanism Design for Agent Ecosystems | 2026 | arXiv，2026-11-30 收录 |
+| [08_AI搜索架构与AgenticSearch_WebSearchActions_Harnessing_Site_Search_Endpoints_for_Agentic_and_Federated_Search.pdf](./08_AI搜索架构与AgenticSearch/08_AI搜索架构与AgenticSearch_WebSearchActions_Harnessing_Site_Search_Endpoints_for_Agentic_and_Federated_Search.pdf) | WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search | 2026 | arXiv，2026-12-21 收录 |
 
 ### 09_RAG检索优化 RAG 检索优化
 
@@ -276,7 +287,8 @@
 | [10_搜索评估治理_CHASE_How_Content_Ecosystems_Are_Reshaped_When_Ranking_Is_the_Only_Target.pdf](./10_搜索评估治理/10_搜索评估治理_CHASE_How_Content_Ecosystems_Are_Reshaped_When_Ranking_Is_the_Only_Target.pdf) | CHASE: How Content Ecosystems Are Reshaped When Ranking Is the Only Target | 2026 | arXiv，2026-10-30 收录 |
 | [10_搜索评估治理_Who_Owns_Digital_News_and_Who_Gets_Cited_Measuring_Media_Concentration_Across_77_Countries_and_Seven_AI_Systems.pdf](./10_搜索评估治理/10_搜索评估治理_Who_Owns_Digital_News_and_Who_Gets_Cited_Measuring_Media_Concentration_Across_77_Countries_and_Seven_AI_Systems.pdf) | Who Owns Digital News, and Who Gets Cited: Measuring Media Concentration Across 77 Countries and Seven AI Systems | 2026 | arXiv，2026-11-02 收录 |
 | [原站 PDF](https://doi.org/10.1007/s43681-026-01532-2) | The Captured Oracle: Authorship and Agency in the Ethics of Answer-Engine Optimization | 2026 | AI and Ethics，2026-11-30 收录 |
-
+| [10_搜索评估治理_Temporal_Dynamics_of_Topical_Relevance.pdf](./10_搜索评估治理/10_搜索评估治理_Temporal_Dynamics_of_Topical_Relevance.pdf) | Temporal Dynamics of Topical Relevance | 2026 | arXiv，2026-12-21 收录 |
+| [10_搜索评估治理_Ask_Twice_Bidirectional_Cross_Encoder_Scoring_for_Faithfulness_Evaluation.pdf](./10_搜索评估治理/10_搜索评估治理_Ask_Twice_Bidirectional_Cross_Encoder_Scoring_for_Faithfulness_Evaluation.pdf) | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation | 2026 | arXiv，2026-12-21 收录 |
 
 ### 11_SEO基础与搜索原理 SEO 基础与搜索原理
 
